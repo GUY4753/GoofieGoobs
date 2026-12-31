@@ -1,0 +1,28 @@
+:root { --night: #0d140e; --raised: #162118; --line: #2c3d2f; --ink: #f1f6ef; --soft: #b4c4b3; --goob: #3ddc3a; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--night); color: var(--ink); font: 1.0625rem/1.65 "Trebuchet MS", "Segoe UI", system-ui, sans-serif; }
+.wrap { max-width: 44rem; margin: 0 auto; padding: 0 1.25rem; }
+header .wrap { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; align-items: center; padding-top: 1.25rem; padding-bottom: 1.25rem; }
+header .name { font-weight: 800; color: var(--goob); text-decoration: none; margin-right: auto; }
+nav { display: flex; flex-wrap: wrap; gap: .25rem 1.25rem; }
+nav a { color: var(--soft); text-decoration: none; padding: .35rem 0; }
+nav a:hover, nav a[aria-current] { color: var(--ink); text-decoration: underline; text-decoration-color: var(--goob); text-underline-offset: .35em; }
+main { padding: 2rem 0 4rem; }
+h1 { font-size: clamp(2.1rem, 7vw, 3.4rem); line-height: 1.08; margin: 0 0 1rem; text-wrap: balance; }
+h2 { font-size: 1.35rem; line-height: 1.3; margin: 2.5rem 0 .5rem; }
+p, ul { margin: 0 0 1rem; }
+ul { padding-left: 1.25rem; }
+li { margin-bottom: .4rem; }
+li::marker { color: var(--goob); }
+a { color: var(--goob); overflow-wrap: anywhere; }
+a:focus-visible { outline: 3px solid var(--goob); outline-offset: 3px; }
+.soft { color: var(--soft); }
+.buttons { display: flex; flex-wrap: wrap; gap: .75rem; margin: 1.75rem 0; }
+.button { border: 2px solid var(--goob); border-radius: 999px; padding: .6rem 1.4rem; font-weight: 700; text-decoration: none; }
+.button.main { background: var(--goob); color: #07210a; }
+.goob { width: 9rem; height: 8rem; margin: 1rem 0 2rem; background: var(--goob); border-radius: 50% 50% 44% 44%; display: flex; justify-content: center; align-items: center; gap: .3rem; }
+.goob i { width: 3.4rem; height: 3.4rem; border-radius: 50%; background: radial-gradient(circle at 55% 55%, #0d140e 0 .55rem, #fff .6rem); }
+.goob i + i { width: 3rem; height: 3rem; background: radial-gradient(circle at 35% 45%, #0d140e 0 .45rem, #fff .5rem); }
+.box { background: var(--raised); border: 1px solid var(--line); border-radius: 14px; padding: 1.1rem 1.25rem; margin: 1.5rem 0; }
+.box p:last-child { margin: 0; }
+footer { border-top: 1px solid var(--line); color: var(--soft); font-size: .95rem; padding: 1.5rem 0 2.5rem; }
